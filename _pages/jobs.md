@@ -4,6 +4,7 @@ title: "Jobs"
 toc: false
 ---
 
+If I have any positions available at the moment, you will find them listed [here](https://probabll.github.io/jobs/).
 
 Read [this](https://vene.ro/mletter.html) before you apply for a position to work with me. I agree with every point Vlad makes in that statement. 
 
@@ -14,4 +15,3 @@ Also, let me add a few practical things:
 * If the job ad does not ask you to list referees, please don't list them and please don't email me to let me know who is ready and willing to provide a reference letter for you. 
 
 
-If I have any positions available at the moment, you will find them listed [here](https://probabll.github.io/jobs/).
